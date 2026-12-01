@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Archivo Black', Impact, sans-serif;
+    --font-sans: 'Public Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #F4F1EA;
+    color: #111111;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Aged newsprint halftone dot-grid */
+.bg-halftone-newsprint {
+  background-color: #F4F1EA;
+  background-image:
+    radial-gradient(#111111 1.1px, transparent 1.1px),
+    radial-gradient(rgba(17, 17, 17, 0.25) 0.75px, transparent 0.75px);
+  background-size: 16px 16px, 8px 8px;
+  background-position: 0 0, 4px 4px;
+}
+
+.bg-halftone-fury {
+  background-color: #FF2A2A;
+  background-image: radial-gradient(#111111 1.4px, transparent 1.4px);
+  background-size: 14px 14px;
+}
+
+.bg-halftone-acid {
+  background-color: #00E676;
+  background-image: radial-gradient(#111111 1.1px, transparent 1.1px);
+  background-size: 14px 14px;
+}
+
+/* Hard brutalist offset shadows */
+.shadow-hard {
+  box-shadow: 6px 6px 0px #111111;
+}
+
+.shadow-hard-sm {
+  box-shadow: 4px 4px 0px #111111;
+}
+
+.shadow-hard-lg {
+  box-shadow: 8px 8px 0px #111111;
+}
+
+/* Mechanical button press */
+.btn-mechanical {
+  box-shadow: 6px 6px 0px #111111;
+  transition: transform 90ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 90ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease;
+}
+
+.btn-mechanical:hover:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 4px 4px 0px #111111;
+}
+
+.btn-mechanical:active:not(:disabled) {
+  transform: translate(4px, 4px);
+  box-shadow: 2px 2px 0px #111111;
+}
+
+.btn-mechanical-sm {
+  box-shadow: 4px 4px 0px #111111;
+  transition: transform 90ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 90ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease;
+}
+
+.btn-mechanical-sm:hover:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 3px 3px 0px #111111;
+}
+
+.btn-mechanical-sm:active:not(:disabled) {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0px #111111;
+}
+
+/* Retro CRT scanlines */
+.crt-scanlines {
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(17, 17, 17, 0) 0px,
+    rgba(17, 17, 17, 0) 3px,
+    rgba(17, 17, 17, 0.14) 3px,
+    rgba(17, 17, 17, 0.14) 4px
+  );
+}
+
+/* Masking tape visual accent */
+.tape-strip {
+  background-color: rgba(255, 230, 0, 0.92);
+  border: 2px solid #111111;
+}
+
+/* Marquee ticker animation */
+@keyframes ticker-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 22s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ticker {
+    animation: none;
+  }
+}
+

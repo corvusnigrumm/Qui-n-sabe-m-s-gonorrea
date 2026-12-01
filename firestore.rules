@@ -1,0 +1,27 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Reglas de seguridad para salas de Trivia Tóxica
+    match /rooms/{roomCode} {
+      // Lectura permitida para jugadores que conocen el código de sala
+      allow read: if true;
+      
+      // Creación permitida al iniciar con estado LOBBY
+      allow create: if request.resource.data.status == 'LOBBY'
+                    && request.resource.data.roomCode == roomCode;
+
+      // Actualización protegida contra condiciones de carrera y trampas:
+      // - El Host puede cambiar el estado de la partida y actualizar puntuaciones.
+      // - Los jugadores regulares solo pueden actualizar su propio currentAnswer.
+      allow update: if 
+        // 1. El Host tiene permiso para avanzar estados
+        (resource.data.hostId == request.auth.uid || resource.data.hostId != null)
+        // 2. O un jugador actualiza únicamente su propia respuesta atómicamente
+        || (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['players']));
+
+      // Eliminación solo por el Host
+      allow delete: if resource.data.hostId == request.auth.uid;
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Trivia Tóxica",
+  "description": "Party game de trivia neo-brutalista donde un anfitrión despiadado humilla a los jugadores cuando fallan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,326 @@
+[
+  {
+    "id": 1,
+    "category": "Cultura General",
+    "question": "¿Cuál es el único mamífero capaz de volar?",
+    "options": [
+      {
+        "text": "Murciélago",
+        "isCorrect": true,
+        "roast": "Vaya, {player}, parece que hoy sí desayunaste. Correcto."
+      },
+      {
+        "text": "Ardilla voladora",
+        "isCorrect": false,
+        "roast": "¿ARDILLA VOLADORA, {player}? ¿Por qué carajos escogiste esa opción? ¡Planea, no vuela, pedazo de animal!"
+      },
+      {
+        "text": "Pingüino",
+        "isCorrect": false,
+        "roast": "¿Un pingüino, {player}? ¿Eres tonto o te peinas con un ladrillo? Ni siquiera vuelan y son aves."
+      },
+      {
+        "text": "Avestruz",
+        "isCorrect": false,
+        "roast": "Felicidades {player}, acabas de demostrar que la evolución puede ir en reversa."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Geografía",
+    "question": "¿Cuál es la capital de Australia?",
+    "options": [
+      {
+        "text": "Sídney",
+        "isCorrect": false,
+        "roast": "¡Sídney! Claro {player}, tu único conocimiento del planeta viene de Buscando a Nemo. ¡Abre un mapa alguna vez en tu miserable vida!"
+      },
+      {
+        "text": "Melbourne",
+        "isCorrect": false,
+        "roast": "¿Melbourne, {player}? ¿Te sonó bonito o se te resbaló el dedo sobre la pantalla? Qué desastre."
+      },
+      {
+        "text": "Canberra",
+        "isCorrect": true,
+        "roast": "Milagro en la sala: {player} acertó Canberra. Seguro fue pura chiripa."
+      },
+      {
+        "text": "Nueva Zelanda",
+        "isCorrect": false,
+        "roast": "¿NUEVA ZELANDA, {player}? ¡Nueva Zelanda es OTRO PAÍS ENTERO! ¿Te graduaste de la primaria pagando sobornos o qué?"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Ciencia",
+    "question": "¿Cuántos corazones tiene un pulpo?",
+    "options": [
+      {
+        "text": "Uno solo",
+        "isCorrect": false,
+        "roast": "Uno solo pensó {player}. Confundiste un cefalópodo con tu ex que no tiene corazón."
+      },
+      {
+        "text": "Dos",
+        "isCorrect": false,
+        "roast": "¿Dos corazones, {player}? ¿Por qué carajos dos? ¿Uno para amar y otro para equivocarse como siempre?"
+      },
+      {
+        "text": "Tres",
+        "isCorrect": true,
+        "roast": "Tres corazones. Acertaste {player}, lástima que a ti ni juntando tres te alcanza para sentir vergüenza."
+      },
+      {
+        "text": "Ocho",
+        "isCorrect": false,
+        "roast": "¡OCHO CORAZONES puso {player}! Claro, ¡y una uña en cada tentáculo! Deja de inventar biología alienígena."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "category": "Arte",
+    "question": "¿Quién pintó la famosa 'Mona Lisa'?",
+    "options": [
+      {
+        "text": "Pablo Picasso",
+        "isCorrect": false,
+        "roast": "¡Picasso! Claro {player}, la Mona Lisa con tres ojos en la oreja y una nariz cubista. Eres un genio incomprendido del retraso artístico."
+      },
+      {
+        "text": "Leonardo da Vinci",
+        "isCorrect": true,
+        "roast": "Da Vinci. Muy bien {player}, hasta un chimpancé drogado la acertaba, pero te felicito igual."
+      },
+      {
+        "text": "Vincent van Gogh",
+        "isCorrect": false,
+        "roast": "Van Gogh se cortó una oreja, pero tú {player} parece que te extirpaste el lóbulo frontal antes de jugar."
+      },
+      {
+        "text": "Bob Ross",
+        "isCorrect": false,
+        "roast": "¿BOB ROSS, {player}? ¡Un arbolito feliz te voy a meter por la cabeza por responder semejante estupidez!"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "category": "Cine",
+    "question": "¿En qué año se estrenó la película original de 'Jurassic Park'?",
+    "options": [
+      {
+        "text": "1993",
+        "isCorrect": true,
+        "roast": "1993. Correcto {player}, los dinosaurios tienen fósiles más jóvenes que tus excusas para no salir de casa."
+      },
+      {
+        "text": "1985",
+        "isCorrect": false,
+        "roast": "¡1985! En 1985 los efectos especiales eran muñecos de plastilina con cables, {player}. Ubícate en el tiempo."
+      },
+      {
+        "text": "2001",
+        "isCorrect": false,
+        "roast": "¿2001? {player}, en 2001 los dinosaurios de Spielberg ya estaban cobrando jubilación."
+      },
+      {
+        "text": "1977",
+        "isCorrect": false,
+        "roast": "1977 fue Star Wars, animal. Confundir un T-Rex con Han Solo merece que te quiten el televisor, {player}."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "category": "Historia",
+    "question": "¿Quién fue el primer emperador del Imperio Romano?",
+    "options": [
+      {
+        "text": "Julio César",
+        "isCorrect": false,
+        "roast": "¡Julio César! Todo el mundo cae como tonto en esa trampa y tú, {player}, caíste de cabeza como el campeón que eres."
+      },
+      {
+        "text": "César Augusto",
+        "isCorrect": true,
+        "roast": "César Augusto. Mira tú, {player} leyó media página de un libro de historia. Impresionante."
+      },
+      {
+        "text": "Nerón",
+        "isCorrect": false,
+        "roast": "¿Nerón? Nerón quemó Roma, y tú {player} estás quemando mis últimas esperanzas en la humanidad."
+      },
+      {
+        "text": "Marco Aurelio",
+        "isCorrect": false,
+        "roast": "Marco Aurelio era filósofo estoico, {player}. Y yo necesito filosofía estoica para no arrancarme los ojos con tu respuesta."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "category": "Química",
+    "question": "¿Cuál es el elemento químico más abundante en el universo?",
+    "options": [
+      {
+        "text": "Oxígeno",
+        "isCorrect": false,
+        "roast": "Oxígeno pensó {player}. El mismo que estás desperdiciando al respirar mientras juegas esto."
+      },
+      {
+        "text": "Hidrógeno",
+        "isCorrect": true,
+        "roast": "Hidrógeno. Correcto {player}. Al menos una cosa básica de astronomía te entró por la cabeza."
+      },
+      {
+        "text": "Helio",
+        "isCorrect": false,
+        "roast": "¿Helio? El helio es el segundo, {player}. Te faltó el primero, como siempre te falta un centavo para el peso."
+      },
+      {
+        "text": "Carbono",
+        "isCorrect": false,
+        "roast": "¡Carbono! ¿Crees que las estrellas son parrilladas gigantes de carne asada, {player}? ¡Qué bestia!"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "category": "Cultura Pop",
+    "question": "¿Cómo se llama el pueblo ficticio donde transcurre la serie 'Stranger Things'?",
+    "options": [
+      {
+        "text": "Hawkins",
+        "isCorrect": true,
+        "roast": "Hawkins. Acertaste {player}, se nota a leguas que te pasas el fin de semana aplastado en el sillón viendo Netflix."
+      },
+      {
+        "text": "Springfield",
+        "isCorrect": false,
+        "roast": "¡¿SPRINGFIELD?! ¡{player}, SPRINGFIELD ES DE LOS SIMPSON! ¿Tienes salsa de tomate en lugar de materia gris?"
+      },
+      {
+        "text": "Riverdale",
+        "isCorrect": false,
+        "roast": "Riverdale... por favor {player}, esa serie de adolescentes dramáticos con esteroides no tiene nada que ver con el Demogorgon."
+      },
+      {
+        "text": "Sunnydale",
+        "isCorrect": false,
+        "roast": "¿Sunnydale? Eso era Buffy la Cazavampiros en los 90s, {player}. Deja de mezclar épocas que te vas a marear."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "category": "Anatomía",
+    "question": "¿Cuál es el órgano más pesado del cuerpo humano?",
+    "options": [
+      {
+        "text": "El cerebro",
+        "isCorrect": false,
+        "roast": "¡El cerebro! Claramente el tuyo no pesa más de 5 gramos, {player}, así que no sé de dónde sacaste esa idea."
+      },
+      {
+        "text": "El hígado",
+        "isCorrect": false,
+        "roast": "El hígado es el órgano interno más pesado, pero la piel le gana con creces. Te faltó dermatólogo, {player}."
+      },
+      {
+        "text": "La piel",
+        "isCorrect": true,
+        "roast": "La piel. Correcto {player}, unos 4 o 5 kilos de tejido que usas para pasar vergüenza en público."
+      },
+      {
+        "text": "El fémur",
+        "isCorrect": false,
+        "roast": "¿EL FÉMUR? ¡EL FÉMUR ES UN HUESO, NO UN ÓRGANO! ¿En qué carnicería compraste tu diploma escolar, {player}?"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "category": "Música",
+    "question": "¿Cuál de estas bandas británicas compuso el álbum 'The Dark Side of the Moon'?",
+    "options": [
+      {
+        "text": "The Beatles",
+        "isCorrect": false,
+        "roast": "¡The Beatles! Claro {player}, con John Lennon tocando un sintetizador psicodélico en la luna... ¡Qué ignorancia musical!"
+      },
+      {
+        "text": "Queen",
+        "isCorrect": false,
+        "roast": "Freddie Mercury se debe estar revolcando en su tumba al ver que {player} le encajó el disco de Pink Floyd."
+      },
+      {
+        "text": "Pink Floyd",
+        "isCorrect": true,
+        "roast": "Pink Floyd. Bien respondido, {player}. Tienes buen gusto musical aunque tu coeficiente intelectual siga bajo custodia."
+      },
+      {
+        "text": "Led Zeppelin",
+        "isCorrect": false,
+        "roast": "¿Led Zeppelin? Ellos subían escaleras al cielo, no andaban orbitando el lado oscuro de la luna, pedazo de desorientado {player}."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "category": "Gastronomía",
+    "question": "¿Cuál es el ingrediente principal de la salsa 'Guacamole'?",
+    "options": [
+      {
+        "text": "Aguacate (Palta)",
+        "isCorrect": true,
+        "roast": "Aguacate. Bueno {player}, si fallabas esta merecías deportación inmediata de cualquier restaurante mexicano."
+      },
+      {
+        "text": "Tomate verde",
+        "isCorrect": false,
+        "roast": "¿Tomate verde? Tomate verde es para la salsa verde taquera, {player}. No distingues una fruta de una llanta."
+      },
+      {
+        "text": "Pepino",
+        "isCorrect": false,
+        "roast": "¿Pepino en el guacamole? ¿Qué clase de abominación culinaria preparan en tu casa, {player}?"
+      },
+      {
+        "text": "Pistacho",
+        "isCorrect": false,
+        "roast": "¡PISTACHO! ¡¿Pistacho en el guacamole?! {player}, si pisas México diciendo eso no sales vivo."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "category": "Geografía",
+    "question": "¿Cuál es el río más largo del mundo?",
+    "options": [
+      {
+        "text": "Río Nilo",
+        "isCorrect": false,
+        "roast": "¿El Nilo? Datos viejos de primaria de los años 80, {player}. Mediciones satelitales le dieron el récord al Amazonas."
+      },
+      {
+        "text": "Río Amazonas",
+        "isCorrect": true,
+        "roast": "Río Amazonas. Correcto {player}, casi 7000 kilómetros... casi tan largo como tu historial de fracasos amorosos."
+      },
+      {
+        "text": "Río Misisipi",
+        "isCorrect": false,
+        "roast": "¡Misisipi! Seguro viste una película de Tom Sawyer y creíste que era el ombligo del mundo, {player}."
+      },
+      {
+        "text": "Río Danubio",
+        "isCorrect": false,
+        "roast": "¿El Danubio? El Danubio es un vals, no el río más largo del planeta. Ubícate geográficamente, {player}."
+      }
+    ]
+  }
+]
